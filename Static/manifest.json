@@ -1,0 +1,10 @@
+{
+  "name": "CompanyScope — Company News Intelligence",
+  "short_name": "CompanyScope",
+  "description": "Personal company news research dashboard",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#142b45",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

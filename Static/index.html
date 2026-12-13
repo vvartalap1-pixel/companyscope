@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142b45">
+  <meta name="description" content="Personal company news intelligence dashboard">
+  <title>CompanyScope — Company News Intelligence</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="mark">CS</div><div><strong>CompanyScope</strong><small>PERSONAL COMPANY INTELLIGENCE</small></div></div>
+  <span class="private">PRIVATE WORKSPACE</span>
+</header>
+<main>
+  <section class="intro">
+    <p class="eyebrow">INDIA + GLOBAL MARKETS</p>
+    <h1>Company news.<br><span>All in one place.</span></h1>
+    <p class="sub">Search a company or ticker to collect publicly available news from multiple sources.</p>
+  </section>
+
+  <section class="search-card">
+    <label for="company">Company name or ticker</label>
+    <div class="search-row">
+      <input id="company" placeholder="e.g. Reliance Industries, Firstsource, Apple, AAPL" autocomplete="off">
+      <button id="searchBtn">Search news</button>
+    </div>
+    <div class="controls">
+      <label class="period">Time period
+        <select id="days"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option></select>
+      </label>
+      <span class="hint">Sources: Google News RSS + GDELT</span>
+    </div>
+  </section>
+
+  <section id="status" class="status" aria-live="polite">Enter a company name to begin.</section>
+  <section id="results" class="results">
+    <div class="empty"><div class="empty-icon">⌕</div><h2>Your research feed starts here</h2><p>Search any listed or private company. Open each headline at its original publisher.</p></div>
+  </section>
+  <p class="disclaimer">CompanyScope is a personal research tool. Headlines and snippets are provided by third-party sources. Keyword sentiment is indicative only and is not financial advice.</p>
+</main>
+<footer>CompanyScope MVP · Built for personal use</footer>
+<script src="/app.js"></script>
+</body>
+</html>
