@@ -83,7 +83,7 @@ def sentiment(title, summary):
 
 @app.get("/")
 def index():
-    return send_from_directory("static", "index.html")
+   return app.send_static_file("index.html")
 
 @app.get("/api/search")
 def search():
